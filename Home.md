@@ -5,6 +5,7 @@
 - The latest [public SD archive](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.5.1) is the experimental **v1.5.1** build.
 - A private NX1 reported **7Hack 1.5.3 confirmed**. Confirmation records the installed version. The revised Web Studio shutter still needs a physical test that produces a new file on the NX1 SD card.
 - The 1.5.3 JPEG stack changes preserve spaces in folder and file names and base minimum-frame checks on the number of images.
+- ARM emulation covered all six JPEG stack commands with paths containing spaces, shutter release, and simulated JPEG and SRW saves. A capture command that returned without creating a file produced an error.
 
 ## Web Studio and JPEG looks
 

@@ -2,14 +2,12 @@
 
 ## Release and test status
 
-- The latest [public SD archive](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.5.1) is the experimental **v1.5.1** build.
-- A private NX1 reported **7Hack 1.5.3 confirmed**. Confirmation records the installed version. The revised Web Studio shutter still needs a physical test that produces a new file on the NX1 SD card.
-- The 1.5.3 JPEG stack changes preserve spaces in folder and file names and base minimum-frame checks on the number of images.
-- ARM emulation covered all six JPEG stack commands with paths containing spaces, shutter release, and simulated JPEG and SRW saves. A capture command that returned without creating a file produced an error.
+- [7Hack 1.6.0 Beta 1](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.6.0-beta.1) is the public SD prerelease for NX1 firmware 1.41. It adds XPan and 21:9 panorama guides and export, shot confirmation, automatic gallery refresh and SD diagnostics. [Beta 1 setup and test status](Public-Beta).
+- [7Hack 1.5.4 GM](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.5.4) is the stable release. A physical NX1 accepted and confirmed the signed OTA from 1.5.3 after menu, shutter, playback and SD JPEG checks.
 
 ## Web Studio and JPEG looks
 
-Web Studio runs on camera loopback through the key-only SSH tunnel. The revised remote shutter waits for a new JPEG or SRW in DCIM before reporting that a photo was saved. See the [remote access guide](https://github.com/sev7enITA/NX1_7Hack/blob/main/sdcard/SSH-NX1.txt).
+Web Studio runs on camera loopback through the key-only SSH tunnel. In Beta 1, select JPEG, SRW or JPEG+SRW before shooting. Web Studio waits for the selected file or pair in DCIM and recovers the result after reconnection. Remote capture in Beta 1 awaits a physical NX1 test. See the [remote access guide](https://github.com/sev7enITA/NX1_7Hack/blob/main/sdcard/SSH-NX1.txt).
 
 For colour, take a standard JPEG or RAW+JPEG first, then open **Preview Latest JPEG** to compare before and after. **Develop Latest JPEG Copy** saves a separate JPEG. Live LUT on the capture screen remains experimental.
 

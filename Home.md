@@ -4,6 +4,7 @@
 
 - [7Hack 1.6.0 Beta 1](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.6.0-beta.1) is the public SD prerelease for NX1 firmware 1.41. It adds XPan and 21:9 panorama guides and export, shot confirmation, automatic gallery refresh and SD diagnostics. [Beta 1 setup and test status](Public-Beta).
 - [7Hack 1.5.4 GM](https://github.com/sev7enITA/NX1_7Hack/releases/tag/v1.5.4) is the stable release. A physical NX1 accepted and confirmed the signed OTA from 1.5.3 after menu, shutter, playback and SD JPEG checks.
+- [Reproduce the Beta 1 tests with QEMU](Beta-1-QEMU-Test-Guide) for the commands, lab results and physical NX1 checklist.
 
 ## Web Studio and JPEG looks
 
